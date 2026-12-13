@@ -12,3 +12,6 @@ Each release contains:
 
 The contents of this repository are written by an automated workflow; do not
 edit them by hand.
+
+Releases are listed under the repository's **Releases** tab; each one is
+archived on the Zenodo Sandbox.
