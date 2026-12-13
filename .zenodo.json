@@ -1,0 +1,14 @@
+{
+  "title": "Methods test (dummy) - Field to Market",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "Dummy release used to test the private-to-public-to-Zenodo release workflow. Not a real publication.",
+  "creators": [
+    { "name": "Field to Market" }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["test"],
+  "communities": [
+    { "identifier": "ftm-methods-test" }
+  ]
+}
