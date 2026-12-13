@@ -1,3 +1,4 @@
-Dummy release v0.0.1 for testing the release workflow. Not a real publication.
+Dummy release v0.0.2 for testing the release workflow. Not a real publication.
 
-- First dummy release (test 1: normal run).
+- Second dummy release (test 2: new version under the same concept DOI).
+- Regenerated dummy PDF and site.
